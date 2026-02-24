@@ -1,0 +1,5 @@
+﻿Analyzing access_shield...                                      
+
+warning - Unused import: 'package:encrypt/encrypt.dart' - lib\providers\file_vault_provider.dart:6:8 - unused_import
+warning - Unused import: '../services/secure_storage_service.dart' - lib\screens\settings_screen.dart:6:8 - unused_import
+

@@ -1,0 +1,129 @@
+{
+  "@@locale": "en",
+
+  "appTitle": "VAULT",
+  "unlockVault": "Unlock VAULT",
+  "welcomeToVault": "Welcome to VAULT",
+  "createMasterPasswordSubtitle": "Create a Master Password to protect your data.",
+  "masterPassword": "Master Password",
+  "confirmPassword": "Confirm Password",
+  "createVault": "Create Vault",
+  "unlock": "Unlock",
+  "unlockWithBiometrics": "Unlock with Biometrics",
+  "forgotPasswordResetApp": "Forgot Password? Reset App",
+  "incorrectPassword": "Incorrect Password",
+  "passwordMinLength": "Password must be at least 6 characters",
+  "passwordsDoNotMatch": "Passwords do not match",
+
+  "passwordVault": "Password Vault",
+  "secureFileVault": "Secure File Vault",
+  "academy": "Academy",
+  "passwords": "Passwords",
+  "fileVault": "File Vault",
+  "learn": "Learn",
+
+  "noPasswordsSaved": "No passwords saved yet.",
+  "addFirstPassword": "Add Your First Password",
+  "passwordCopied": "Password copied",
+  "addPassword": "Add Password",
+  "editPassword": "Edit Password",
+  "serviceName": "Service Name",
+  "serviceNameHint": "e.g. Google, Facebook",
+  "usernameEmail": "Username / Email",
+  "password": "Password",
+  "pleaseEnterServiceName": "Please enter a service name",
+  "pleaseEnterUsername": "Please enter a username",
+  "pleaseEnterPassword": "Please enter a password",
+  "hideGenerator": "Hide Generator",
+  "generateStrongPassword": "Generate Strong Password",
+  "save": "Save",
+
+  "passwordGenerator": "Password Generator",
+  "copiedToClipboard": "Copied to clipboard",
+  "length": "Length",
+  "uppercaseAZ": "Uppercase (A-Z)",
+  "numbers09": "Numbers (0-9)",
+  "symbols": "Symbols (!@#)",
+
+  "yourSecureVaultEmpty": "Your Secure Vault is Empty",
+  "importFilesToEncrypt": "Import files to encrypt them with AES-256",
+  "howItWorks": "How It Works",
+  "howItWorksContent": "• Files are encrypted using AES-256\n• Stored securely in the app sandbox\n• Accessible only through this vault\n• Decrypted temporarily for viewing",
+  "importFile": "Import File",
+  "fileEncryptedAdded": "File encrypted and added to vault!",
+  "failedToDecrypt": "Failed to decrypt file.",
+  "deleteEncryptedFile": "Delete Encrypted File",
+  "deleteFileConfirm": "Permanently delete \"{fileName}\" from the vault?",
+  "@deleteFileConfirm": {
+    "placeholders": {
+      "fileName": {
+        "type": "String"
+      }
+    }
+  },
+  "encrypted": "Encrypted",
+  "viewFile": "View File",
+  "delete": "Delete",
+  "cancel": "Cancel",
+  "confirm": "Confirm",
+
+  "settings": "Settings",
+  "security": "SECURITY",
+  "biometricUnlock": "Biometric Unlock",
+  "biometricUseFingerprint": "Use FaceID or fingerprint to unlock",
+  "biometricNotAvailable": "Not available on this device",
+  "biometricEnabled": "Biometric login enabled!",
+  "biometricDisabled": "Biometric login disabled.",
+  "incorrectPasswordShort": "Incorrect password.",
+  "confirmMasterPassword": "Confirm Master Password",
+  "about": "ABOUT",
+  "version": "Version 1.0.0",
+  "encryption": "Encryption",
+  "encryptionType": "AES-256 / SHA-256",
+  "storage": "Storage",
+  "storageType": "100% Local (Offline)",
+
+  "resetApplication": "Reset Application",
+  "resetWarning": "This will permanently delete ALL your data:\n\n• All saved passwords\n• All encrypted files in the vault\n• Master password\n• Biometric settings\n\nThis action CANNOT be undone.",
+  "resetEverything": "Reset Everything",
+
+  "authenticateToAccess": "Authenticate to access VAULT",
+
+  "driveEncryptedLocked": "Drive Encrypted & Locked",
+  "driveEncryptedUnlocked": "Drive Encrypted & Unlocked",
+  "driveNotEncrypted": "Drive Not Encrypted",
+  "localDataVolume": "Local Data Volume (C:)",
+  "processing": "{percent}% Processing...",
+  "@processing": {
+    "placeholders": {
+      "percent": {
+        "type": "int"
+      }
+    }
+  },
+  "whyEncrypt": "Why Encrypt?",
+  "whyEncryptContent": "Encrypted data cannot be read without the correct key (password). Even if someone steals your device, your data remains safe.",
+  "turnOnBitLocker": "Turn On BitLocker",
+  "enterDrivePassword": "Enter Drive Password",
+  "invalidPasswordSimulation": "Invalid Password (Simulation: Enter anything)",
+  "unlockDrive": "Unlock Drive",
+  "protectedFiles": "Protected Files:",
+  "lockDrive": "Lock Drive",
+  "turnOffBitLocker": "Turn Off BitLocker (Decrypt)",
+
+  "eduEncryptionTitle": "Encryption",
+  "eduEncryptionDesc": "The process of converting information into a secret code.",
+  "eduEncryptionContent": "# What is Encryption?\n\nEncryption is a method that makes data unreadable for anyone who doesn't have the decryption key (password or digital key).\n\n## Symmetric vs Asymmetric\n- **Symmetric (AES)**: The same key is used to encrypt and decrypt. Very fast, used for encrypting hard drives or password databases (like in this app).\n- **Asymmetric (RSA)**: A public key encrypts, a private key decrypts. Used for secure internet communications (HTTPS).\n\nIn VAULT, we use AES (Advanced Encryption Standard) to protect your passwords.",
+  "eduHashTitle": "Hash",
+  "eduHashDesc": "A unique digital fingerprint of a file or password.",
+  "eduHashContent": "# Hashing\n\nUnlike encryption, hashing is irreversible. You cannot recover the original password from its hash.\n\n## What is it for?\nIt's ideal for storing passwords. When a user logs in, the system hashes the entered password and compares it with the stored hash. If they match, the password is correct.\n\n## SHA-256\nWe use SHA-256 in this app to verify your Master Password without ever storing it in plain text.",
+  "eduBruteForceTitle": "Brute Force Attack",
+  "eduBruteForceDesc": "Trying all possible combinations to find a password.",
+  "eduBruteForceContent": "# Brute Force Attack\n\nA hacking method that consists of testing all possible combinations (aaaa, aaab, aaac...) until finding the right one.\n\n## How to protect yourself?\n1. **Length**: The longer a password, the more combinations. An 8-character password can be cracked instantly. 12 characters or more is recommended.\n2. **Complexity**: Mixing uppercase, lowercase, numbers, and symbols greatly increases the number of possibilities.\n3. **Throttling**: Waiting a few seconds after a failed attempt to prevent rapid testing.",
+  "eduGdprTitle": "GDPR",
+  "eduGdprDesc": "General Data Protection Regulation.",
+  "eduGdprContent": "# GDPR\n\nA European law that protects citizens' personal data.\n\n## Key Principles:\n1. **Consent**: The user must clearly agree to the collection of their data.\n2. **Right to be forgotten**: You can request the deletion of your data.\n3. **Minimization**: A company should only collect what is strictly necessary (no \"just in case\" collection).\n4. **Security**: Companies must protect data (encryption, restricted access).\n\nThis app complies with GDPR by storing everything locally on your phone, without sending anything to external servers.",
+  "eduBestPracticesTitle": "Best Practices",
+  "eduBestPracticesDesc": "Tips to secure your digital life.",
+  "eduBestPracticesContent": "# The 10 Commandments of Security\n\n1. Never reuse the same password.\n2. Use a password manager (like VAULT!).\n3. Enable two-factor authentication (2FA) wherever possible.\n4. Update your software regularly.\n5. Beware of unknown emails (Phishing).\n6. Lock your screen when you leave your workstation.\n7. Don't plug in USB drives found on the ground.\n8. Use an antivirus.\n9. Make regular backups.\n10. Never share your passwords."
+}
